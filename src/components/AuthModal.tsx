@@ -14,7 +14,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Minus, AlertCircle } from "lucide-react";
+import { Minus } from "lucide-react";
 
 export function AuthModal({ children }: { children: React.ReactNode }) {
   const [isLoading, setIsLoading] = useState(false);
@@ -29,17 +29,6 @@ export function AuthModal({ children }: { children: React.ReactNode }) {
   const { login, register } = useAuth();
   const navigate = useNavigate();
 
-  // Dummy credentials info
-  const dummyCredentials = {
-    student: {
-      email: "student@edu360.com",
-      password: "student123",
-    },
-    recruiter: {
-      email: "recruiter@edu360.com",
-      password: "recruiter123",
-    },
-  };
 
   const handleSignIn = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -85,11 +74,6 @@ export function AuthModal({ children }: { children: React.ReactNode }) {
     }, 500);
   };
 
-  const fillDummyCredentials = () => {
-    setEmail(dummyCredentials[userType].email);
-    setPassword(dummyCredentials[userType].password);
-    setError("");
-  };
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
@@ -141,17 +125,6 @@ export function AuthModal({ children }: { children: React.ReactNode }) {
           </div>
         </div>
 
-        {/* Demo Credentials Info */}
-        <div className="bg-primary/10 border border-primary/20 rounded-lg p-4 mb-4">
-          <div className="flex gap-2 text-sm">
-            <AlertCircle className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" />
-            <div>
-              <p className="font-semibold text-primary mb-2">Demo Credentials</p>
-              <p className="text-muted-foreground text-xs">Email: {dummyCredentials[userType].email}</p>
-              <p className="text-muted-foreground text-xs">Password: {dummyCredentials[userType].password}</p>
-            </div>
-          </div>
-        </div>
 
         <Tabs defaultValue="signin" className="w-full">
           <TabsList className="grid w-full grid-cols-2 mb-4">
@@ -194,13 +167,6 @@ export function AuthModal({ children }: { children: React.ReactNode }) {
                 </Button>
               </form>
 
-              <Button
-                onClick={fillDummyCredentials}
-                variant="outline"
-                className="w-full"
-              >
-                Use Demo Credentials
-              </Button>
             </div>
           </TabsContent>
           

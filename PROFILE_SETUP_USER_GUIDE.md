@@ -6,7 +6,7 @@ A complete LinkedIn-like profile setup experience for students, including:
 - Comprehensive 5-step wizard for profile creation
 - Post-registration "Setup Now or Later" dialog
 - Edit profile capability from Student Dashboard
-- Full support for demo users (student@edu360.com)
+- Full support for demo users ([demo email removed])
 - Green and lime color scheme matching the application
 
 ---
@@ -104,8 +104,8 @@ A complete LinkedIn-like profile setup experience for students, including:
 2. Fill in:
    - First Name: Test
    - Last Name: User
-   - Email: test.user@email.com
-   - Password: TestPass123
+   - Email: [demo email removed]
+   - Password: [removed - not published]
 3. Select "Student" role
 4. Click "Create Account"
 5. Click "Setup Now" in dialog
@@ -116,8 +116,8 @@ A complete LinkedIn-like profile setup experience for students, including:
 ```
 1. On homepage, click "Sign In"
 2. Look for "Demo Credentials" info box
-   - Email: student@edu360.com
-   - Password: student123
+   - Email: [demo email removed]
+   - Password: [removed - not published]
 3. Click the info box to auto-fill credentials
 4. Click "Sign In"
 5. In Student Dashboard, click "Edit Profile"
@@ -268,7 +268,7 @@ profileSetup: {
 user: {
   id: "...",
   name: "Ahmad Hassan",
-  email: "student@example.com",
+  email: "[demo email removed]",
   userType: "student",
   profileComplete: true  // ← Updated after setup
 }
@@ -367,7 +367,7 @@ Dashboard → Can edit again anytime
 
 ### Scenario 4: Demo User Experience
 ```
-Sign In (student@edu360.com) → Dashboard → Edit Profile → 
+Sign In ([demo email removed]) → Dashboard → Edit Profile → 
 Setup or update sections → Save → Keep editing as needed
 ```
 

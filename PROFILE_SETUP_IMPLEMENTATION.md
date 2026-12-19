@@ -41,12 +41,12 @@ Successfully implemented a comprehensive LinkedIn-like profile setup wizard with
   - Clicking button navigates to `/profile-setup`
   - Edit mode automatically loads existing profile data
   - Allows updating all profile sections
-  - Demo users (student@edu360.com) can fully edit their profile
+  - Demo users ([demo email removed]) can fully edit their profile
 
 ### 4. **Demo User Support** ✅
 - **Features**:
-  - Demo user email: `student@edu360.com`
-  - Password: `student123`
+  - Demo user email: `[demo email removed]`
+  - Password: [removed - not published]
   - Can register, set up profile, and edit profile data
   - All profile data persists in localStorage
   - Full feature parity with regular users
@@ -109,7 +109,7 @@ interface ProfileData {
 6. Saves and returns to dashboard
 
 ### Demo User Flow
-1. Click "Demo Credentials" info box (auto-fills with student@edu360.com / student123)
+1. Click "Demo Credentials" info box (auto-fills with [demo email removed] / [removed]
 2. Click "Sign In"
 3. Redirected to Student Dashboard
 4. Can click "Edit Profile" to set up their profile
@@ -205,7 +205,7 @@ interface ProfileData {
 - [ ] Changes persist to localStorage
 
 ### Demo User
-- [ ] Can register with student@edu360.com
+- [ ] Can register with [demo email removed]
 - [ ] Can set up profile
 - [ ] Can edit profile multiple times
 - [ ] All changes persist

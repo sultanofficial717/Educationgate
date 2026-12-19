@@ -25,9 +25,7 @@ Secure, dual-role authentication supporting both students and recruiters:
 * **Student Login:** Access to personal dashboard, eligibility tools, and profile management
 * **Recruiter Login:** Advanced recruitment dashboard for job postings and candidate management
 * **Secure Session Management:** localStorage-based persistence with protected routes
-* **Demo Credentials:**
-  - **Student:** `student@edu360.com` / `student123`
-  - **Recruiter:** `recruiter@edu360.com` / `recruiter123`
+* **Demo Access:** Demo account credentials are not published. Create a local account after running the project, or ask the maintainer for a demo login.
 
 ### Student Professional Dashboard
 
@@ -331,7 +329,7 @@ All dashboard pages are protected:
 
 - Input validation on registration/login
 - Error message display
-- "Use Demo Credentials" quick-fill option
+- Local demo quick-fill option (development only)
 - Form reset after successful submission
 
 ### 4. Data Persistence
